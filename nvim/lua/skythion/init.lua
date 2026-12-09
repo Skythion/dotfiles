@@ -1,6 +1,7 @@
 require("skythion.set")
 require("skythion.remap")
 
+require("skythion.flake8").setup()
 require("skythion.mypy").setup()
 require("skythion.lazy").setup()
 
