@@ -45,9 +45,16 @@ return {
       filetypes = { "c", "cpp", "objc", "objcpp", "tpp" },
     })
 
+    vim.lsp.config("basedpyright", {
+      settings = {
+        basedpyright = {
+          analysis = { typeCheckingMode = "standard" },
+        },
+      },
+    })
     require("mason").setup()
     require("mason-lspconfig").setup({
-      ensure_installed = { "lua_ls", "clangd" },
+      ensure_installed = { "lua_ls", "clangd", "basedpyright" },
     })
 
     local cmp_select = { behavior = cmp.SelectBehavior.Select }
