@@ -13,6 +13,7 @@ set colorcolumn=80
 " confort
 set number
 set mouse=a
+set relativenumber
 
 let g:ale_lint_on_text_changed = 'normal'
 
