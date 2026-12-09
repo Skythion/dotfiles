@@ -16,4 +16,7 @@ ln -sf "$DIR/my_configs.vim" "$HOME/.vim_runtime/my_configs.vim"
 # nvim perso based on arkturius
 ln -sfn "$HOME/dotfiles/nvim" "$HOME/.config/nvim"
 
+# isntall nvim
+bash "$DIR/install-nvim.sh"
+
 echo "Dotfiles installes."

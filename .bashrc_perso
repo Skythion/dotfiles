@@ -1,2 +1,3 @@
 alias ce42='gcc -g -Wall -Wextra -Werror *.c && ./a.out'
 alias cc42='gcc -g -Wall -Wextra -Werror *.c'
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
