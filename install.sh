@@ -13,4 +13,7 @@ sh "$HOME/.vim_runtime/install_awesome_vimrc.sh"
 # reglage perso
 ln -sf "$DIR/my_configs.vim" "$HOME/.vim_runtime/my_configs.vim"
 
+# nvim perso based on arkturius
+ln -sfn "$HOME/dotfiles/nvim" "$HOME/.config/nvim"
+
 echo "Dotfiles installes."
