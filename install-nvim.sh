@@ -45,3 +45,6 @@ if [ -e "$HOME/.config/nvim" ] && [ ! -L "$HOME/.config/nvim" ]; then
 fi
 ln -sfn "$DIR/nvim" "$HOME/.config/nvim"
 echo "Config nvim liée."
+
+# 4. mypy
+command -v mypy >/dev/null 2>&1 || python3 -m pip install --user mypy || echo "mypy non installé (voir pipx)"

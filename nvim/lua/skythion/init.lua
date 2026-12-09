@@ -1,6 +1,7 @@
 require("skythion.set")
 require("skythion.remap")
 
+require("skythion.mypy").setup()
 require("skythion.lazy").setup()
 
 vim.api.nvim_create_autocmd('TermOpen', {
