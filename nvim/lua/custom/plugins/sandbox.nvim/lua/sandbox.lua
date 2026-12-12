@@ -27,7 +27,7 @@ M.twindow = function()
 	})
 
 	vim.api.nvim_set_option_value('filetype', 'terminal', {buf = buf})
-	vim.fn.termopen(vim.o.shell)
+	vim.fn.termopen(vim.fn.executable("fish") == 1 and "fish" or vim.o.shell)
 end
 
 return M

@@ -19,4 +19,7 @@ ln -sfn "$HOME/dotfiles/nvim" "$HOME/.config/nvim"
 # isntall nvim
 bash "$DIR/install-nvim.sh"
 
+# remove fish message
+command -v fish >/dev/null 2>&1 && fish -c 'set -U fish_greeting'
+
 echo "Dotfiles installes."
